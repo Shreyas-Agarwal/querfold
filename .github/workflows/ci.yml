@@ -36,8 +36,7 @@ jobs:
   android:
     name: Android (${{ matrix.abi }})
     runs-on: ubuntu-24.04
-    # Zugvogel 1.0.0-alpha.0 compiles DuckDB. Later versions download it.
-    timeout-minutes: 120
+    timeout-minutes: 45
     strategy:
       fail-fast: false
       matrix:
