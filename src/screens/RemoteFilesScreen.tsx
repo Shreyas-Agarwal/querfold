@@ -74,7 +74,7 @@ export function RemoteFilesScreen() {
       try {
         const db = HybridDuckDB.open(':memory:', {})
         dbRef.current = db
-        await db.execute('INSTALL httpfs; LOAD httpfs;')
+        await db.execute('LOAD httpfs')
         if (!cancelled) setIsExtLoading(false)
       } catch (e: any) {
         if (!cancelled) {

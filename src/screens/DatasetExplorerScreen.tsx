@@ -126,12 +126,7 @@ export function DatasetExplorerScreen() {
     setHttpfsError(null)
     try {
       const db = HybridDuckDB.open(':memory:', {})
-      try {
-        await db.execute('LOAD httpfs')
-      } catch {
-        await db.execute('INSTALL httpfs')
-        await db.execute('LOAD httpfs')
-      }
+      await db.execute('LOAD httpfs')
       db.close()
       httpfsLoaded = true
     } catch (e: any) {

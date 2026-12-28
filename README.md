@@ -20,7 +20,7 @@ bun start                # in one terminal
 bun run android          # in another
 ```
 
-The first build takes 20 minutes or more, because `zugvogel` 1.0.0-alpha.0 compiles DuckDB. The next version downloads it already compiled.
+The build downloads DuckDB already compiled, so it needs an internet connection the first time.
 
 ## Change the icon
 
