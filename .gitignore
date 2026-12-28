@@ -1,0 +1,25 @@
+# Dependencies and build output
+node_modules/
+build/
+.cxx/
+.gradle/
+.ccache/
+Pods/
+*.xcworkspace/
+DerivedData/
+
+# Local settings and signing keys
+ios/Podfile.lock
+ios/.xcode.env.local
+android/app/release.keystore
+android/keystore.properties
+local.properties
+
+# Editors
+.idea/
+.vscode/
+
+# Misc
+.DS_Store
+*.tsbuildinfo
+*.log

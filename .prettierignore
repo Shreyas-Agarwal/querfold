@@ -1,0 +1,9 @@
+bun.lock
+
+# Native projects, and prose we format by hand
+android/
+ios/
+*.md
+
+# Bundled sample data
+src/data/*.json

@@ -1,0 +1,7 @@
+{
+  "extends": "@react-native/typescript-config",
+  "include": ["src", "index.js"],
+  "compilerOptions": {
+    "types": ["node"]
+  }
+}
